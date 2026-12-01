@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Robert McConnell — Systems at the seams</title><desc id="desc">Industrial instrument panel with amber typography and a schematic connecting protocols, execution and evidence.</desc>
+  <rect width="960" height="300" rx="10" fill="#141b21"/>
+  <rect x="12" y="12" width="936" height="276" rx="5" fill="none" stroke="#45535c"/>
+  <path d="M32 61H928M32 241H928" stroke="#45535c"/>
+  <g fill="#e7aa62" font-family="monospace" font-size="13" letter-spacing="2"><text x="38" y="43">MCC0NNELL / RESEARCH &amp; ENGINEERING</text><text x="922" y="43" text-anchor="end">FIELD NOTES // 01</text></g>
+  <g font-family="monospace"><text x="38" y="119" font-size="45" font-weight="bold" fill="#f1e9d9" letter-spacing="-2">ROBERT</text><text x="38" y="170" font-size="51" font-weight="bold" fill="#f1e9d9" letter-spacing="-2">MCCONNELL</text><text x="40" y="205" font-size="19" fill="#e7aa62">SYSTEMS AT THE SEAMS.</text></g>
+  <g transform="translate(550 80)" font-family="monospace" font-size="12" fill="#b8c7cf" stroke-width="1.5">
+    <path d="M59 32H161V75H272M59 119H161V75" fill="none" stroke="#7594a5"/>
+    <rect x="0" y="13" width="116" height="38" rx="3" fill="#1b252d" stroke="#7594a5"/><text x="58" y="36" text-anchor="middle">PROTOCOL</text>
+    <rect x="0" y="100" width="116" height="38" rx="3" fill="#1b252d" stroke="#7594a5"/><text x="58" y="123" text-anchor="middle">EXECUTION</text>
+    <circle cx="161" cy="75" r="5" fill="#e7aa62" stroke="#141b21"/>
+    <rect x="210" y="55" width="144" height="40" rx="3" fill="#252722" stroke="#e7aa62"/><text x="282" y="79" text-anchor="middle" fill="#e7aa62">EVIDENCE</text>
+  </g>
+  <g font-family="monospace" font-size="13" fill="#b8c7cf" letter-spacing="1"><text x="38" y="266">ACCESSIBILITY / ASSURANCE / OPEN INFRASTRUCTURE</text><text x="922" y="266" text-anchor="end" fill="#e7aa62">● OBSERVE · VERIFY</text></g>
+</svg>
