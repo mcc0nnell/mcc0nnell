@@ -55,13 +55,7 @@ Selected merged changes. Links lead to the original engineering record.
 
 </details>
 
-### 04 — Research lineage
-
-I was a key contributor to the [MITRE/FCC ACE portfolio](https://github.com/mitrefccace), a public research stack for accessible telecommunications, relay experimentation, real-time text, video, and interoperability.
-
-[ACE Omni on Cloudflare](https://github.com/mcc0nnell/ace-omni-cf) continues that experimental approach. Baudot and Tilden extend it toward portable accessibility semantics and federated communications infrastructure.
-
-### 05 — Technical notes
+### 04 — Technical notes
 
 - [Why Apache Matters: The Infrastructure Beneath the Infrastructure](https://mcc0nnell.org/apache)
 - [awesome-federal-tech](https://github.com/mcc0nnell/awesome-federal-tech) — public infrastructure, OSCAL, SBOMs, ATO and assurance tooling.
