@@ -57,8 +57,20 @@ Selected merged changes. Links lead to the original engineering record.
 
 ### 04 — Technical notes
 
-- [Why Apache Matters: The Infrastructure Beneath the Infrastructure](https://mcc0nnell.org/apache)
-- [awesome-federal-tech](https://github.com/mcc0nnell/awesome-federal-tech) — public infrastructure, OSCAL, SBOMs, ATO and assurance tooling.
+| Date | Publication |
+| :--- | :--- |
+| 2026-09-25 | [ChatGPT Has a Mini-App Runtime](https://mcc0nnell.org/blog/chatgpt-has-a-mini-app-runtime/) |
+| 2026-09-24 | [Support and Care](https://mcc0nnell.org/support-and-care/) |
+| 2026-09-03 | [The Posters in the Hallway](https://mcc0nnell.org/horn/story/) |
+| 2026-08-27 | [Why Apache Matters: The Infrastructure Beneath the Infrastructure](https://mcc0nnell.org/apache/) |
+| 2026-08-24 | [I Picked Up a FireCrab License Issue. It Turned Into a Release Compliance System.](https://mcc0nnell.org/blog/firecrab-176-release-compliance/) |
+| 2026-08-24 | [Cloudflare. Sandia. Sandia Again. NIST.](https://mcc0nnell.org/blog/one-day-three-upstreams/) |
+| 2026-08-17 | [I Posted “Headless Salesforce” on Reddit. 50 Days Later, Salesforce Launched Headless 360.](https://mcc0nnell.org/blog/i-posted-headless-salesforce-on-reddit/) |
+| 2026-08-11 | [Cognition Is Replaceable. The World Remains Coherent.](https://mcc0nnell.org/blog/cognition-is-replaceable/) |
+| 2026-08-10 | [The Future Was Sitting in My Inbox](https://mcc0nnell.org/blog/the-future-was-sitting-in-my-inbox/) |
+| 2026-07-06 | [How We Built a Deaf Conference Broadcast Layer](https://mcc0nnell.org/blog/how-we-built-a-deaf-conference-broadcast-layer/) |
+
+[Full journal archive](https://mcc0nnell.org/blog/) · [awesome-federal-tech](https://github.com/mcc0nnell/awesome-federal-tech) — public infrastructure, OSCAL, SBOMs, ATO and assurance tooling.
 
 ---
 
